@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://deda-a1f.pages.dev/sitemap.xml
